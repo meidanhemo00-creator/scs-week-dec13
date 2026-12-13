@@ -76,3 +76,5 @@ footer img{display:block;margin:0 auto 18px;opacity:.9}
  section.wk,section.posts{padding-top:80px}
 }
 @media (prefers-reduced-motion:reduce){.arc{animation:none}html{scroll-behavior:auto}}
+
+.sched.list li{display:block;padding:18px 0}
