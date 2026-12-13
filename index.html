@@ -1,0 +1,397 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SCS · Content week 13–19 Dec 2026</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>:root{--navy:#0F1D27;--n2:#112432;--panel:#16303F;--o:#EC5446;--o1:#F26A57;--am:#FDBE1B;--w:#F3F4F5;--mut:#A7B6C1;--dim:#7F8E99;--line:rgba(255,255,255,.12);--teal:#19B0C1}
+*{margin:0;padding:0;box-sizing:border-box}
+h1,h2,h3,p,.lead{text-wrap:balance}
+html{scroll-behavior:smooth;background:var(--navy)}
+body{font-family:Figtree,system-ui,sans-serif;color:var(--w);-webkit-font-smoothing:antialiased;background:radial-gradient(120% 60% at 50% 0%,#173244 0%,#112432 45%,#0C1A25 100%) fixed;min-height:100vh}
+#grain{position:fixed;inset:0;background:url(grain.png);background-size:512px;opacity:.35;mix-blend-mode:overlay;pointer-events:none;z-index:50}
+.tag{font:600 13px/1 'JetBrains Mono',monospace;letter-spacing:.24em;color:var(--teal);text-transform:uppercase}
+.tag b{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--teal);margin-right:12px;vertical-align:1px}
+.tag.c{text-align:center}
+.lbl{font:600 11px/1 'JetBrains Mono',monospace;letter-spacing:.2em;color:var(--mut);text-transform:uppercase}
+h1{font:500 clamp(44px,7vw,88px)/1.02 Figtree;letter-spacing:-.045em;margin:22px 0 18px}
+h2{font:500 clamp(34px,4.6vw,56px)/1.05 Figtree;letter-spacing:-.035em;margin:16px 0 40px}
+h3{font:500 clamp(26px,3vw,36px)/1.1 Figtree;letter-spacing:-.03em;margin:12px 0 6px}
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;overflow:hidden;text-align:center;padding:48px 24px}
+.grid{position:absolute;inset:0;width:100%;height:100%}
+.hin{position:relative;max-width:820px}
+.logo{height:26px;display:block;margin:0 auto 36px}
+.ring{width:min(300px,62vw);display:block;margin:0 auto 34px}
+.arc{stroke-dasharray:942.5;stroke-dashoffset:113;animation:draw 2.4s cubic-bezier(.65,0,.25,1) .3s backwards}
+@keyframes draw{from{stroke-dashoffset:942.5}}
+.lead{font:400 clamp(18px,2vw,22px)/1.45 Figtree;color:var(--mut);max-width:560px;margin:0 auto}
+.down{display:inline-block;margin-top:40px;font:600 12px/1 'JetBrains Mono',monospace;letter-spacing:.22em;text-transform:uppercase;color:var(--w);text-decoration:none;border-bottom:1px solid var(--o1);padding-bottom:8px}
+.down:hover{color:var(--am)}
+main{max-width:1180px;margin:0 auto;padding:0 28px}
+section.wk,section.posts{padding:110px 0 40px;border-top:1px solid var(--line)}
+.sched{list-style:none}
+.sched li{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.sched .d b{display:block;font:500 28px/1 Figtree;letter-spacing:-.02em}
+.sched .d span{display:block;margin-top:8px;font:500 12px/1 'JetBrains Mono',monospace;letter-spacing:.18em;color:var(--dim);text-transform:uppercase}
+.sched .it{display:grid;gap:10px}
+.sched a{display:grid;grid-template-columns:96px 1fr auto;gap:16px;align-items:baseline;color:var(--w);text-decoration:none;font:500 20px/1.3 Figtree;letter-spacing:-.01em}
+.sched a:hover{color:var(--am)}
+.sched .k{font:600 11px/1 'JetBrains Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--teal)}
+.sched .pl{font:500 13px/1.3 Figtree;color:var(--dim);text-align:right}
+.post{padding:64px 0;border-bottom:1px solid var(--line)}
+.post:last-child{border-bottom:0}
+.ph{display:flex;gap:26px;align-items:flex-start;margin-bottom:36px}
+.num{font:500 14px/1 'JetBrains Mono',monospace;color:var(--o1);letter-spacing:.1em;padding-top:4px;min-width:28px}
+.plat{color:var(--dim);font-size:15px}
+.pb{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:56px;align-items:start;padding-left:54px}
+.phone{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#081118;aspect-ratio:9/16;max-height:78vh}
+.phone video{width:100%;height:100%;object-fit:contain;display:block;background:#081118}
+.car{position:relative}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:18px;border:1px solid var(--line);scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.sl{flex:0 0 100%;scroll-snap-align:start}
+.sl img{width:100%;height:auto;display:block;aspect-ratio:4/5}
+.carnav{display:flex;align-items:center;justify-content:space-between;margin-top:14px}
+.carnav button{background:none;border:1px solid var(--line);color:var(--w);width:44px;height:44px;border-radius:50%;font-size:18px;cursor:pointer;transition:border-color .2s,color .2s}
+.carnav button:hover{border-color:var(--teal);color:var(--teal)}
+.carnav button:disabled{opacity:.3;cursor:default}
+.anim{margin-top:28px}
+.anim video{width:46%;border-radius:12px;border:1px solid var(--line);display:block;margin-bottom:10px}
+.caps{display:grid;gap:22px;min-width:0}
+.cap{border-top:1px solid var(--line);padding-top:16px}
+.caphead{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.copy{font:600 11px/1 'JetBrains Mono',monospace;letter-spacing:.18em;text-transform:uppercase;background:none;border:1px solid var(--line);color:var(--w);padding:9px 14px;border-radius:999px;cursor:pointer;transition:border-color .2s,color .2s}
+.copy:hover{border-color:var(--teal);color:var(--teal)}
+.copy.ok{border-color:var(--teal);color:var(--teal)}
+.cap pre{white-space:pre-wrap;word-wrap:break-word;font:400 15.5px/1.6 Figtree;color:#D5DDE2;max-height:300px;overflow:auto}
+footer{text-align:center;padding:90px 24px 70px;border-top:1px solid var(--line);margin-top:60px}
+footer img{display:block;margin:0 auto 18px;opacity:.9}
+@media (max-width:860px){
+ .pb{grid-template-columns:1fr;gap:36px;padding-left:0}
+ .phone{max-width:360px;margin:0 auto}
+ .car{max-width:440px;margin:0 auto}
+ .anim{max-width:440px;margin:28px auto 0}
+ .sched li{grid-template-columns:1fr;gap:12px}
+ .sched .d b{display:inline;font-size:22px}.sched .d span{display:inline;margin-left:12px}
+ .sched a{grid-template-columns:78px 1fr;font-size:17px}
+ .sched .pl{grid-column:2;text-align:left;margin-top:-4px}
+ .ph{gap:16px}
+ main{padding:0 20px}
+ .tag{font-size:11px;letter-spacing:.14em}
+ .num{font-size:12px;padding-top:1px}
+ section.wk,section.posts{padding-top:80px}
+}
+@media (prefers-reduced-motion:reduce){.arc{animation:none}html{scroll-behavior:auto}}
+</style></head><body>
+<div id="grain"></div>
+<section class="hero"><svg class="grid" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="600" cy="420" r="110" fill="none" stroke="rgba(255,255,255,.07)"/><circle cx="600" cy="420" r="220" fill="none" stroke="rgba(255,255,255,.07)"/><circle cx="600" cy="420" r="330" fill="none" stroke="rgba(255,255,255,.07)"/><circle cx="600" cy="420" r="440" fill="none" stroke="rgba(255,255,255,.07)"/><circle cx="600" cy="420" r="550" fill="none" stroke="rgba(255,255,255,.07)"/><circle cx="600" cy="420" r="660" fill="none" stroke="rgba(255,255,255,.07)"/><circle cx="600" cy="420" r="770" fill="none" stroke="rgba(255,255,255,.07)"/><circle cx="600" cy="420" r="880" fill="none" stroke="rgba(255,255,255,.07)"/><circle cx="600" cy="420" r="990" fill="none" stroke="rgba(255,255,255,.07)"/><circle cx="600" cy="420" r="1100" fill="none" stroke="rgba(255,255,255,.07)"/><circle cx="600" cy="420" r="1210" fill="none" stroke="rgba(255,255,255,.07)"/><line x1="600" y1="420" x2="2100" y2="420" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="2049" y2="808" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="1899" y2="1170" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="1661" y2="1481" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="1350" y2="1719" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="988" y2="1869" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="600" y2="1920" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="212" y2="1869" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="-150" y2="1719" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="-461" y2="1481" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="-699" y2="1170" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="-849" y2="808" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="-900" y2="420" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="-849" y2="32" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="-699" y2="-330" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="-461" y2="-641" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="-150" y2="-879" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="212" y2="-1029" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="600" y2="-1080" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="988" y2="-1029" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="1350" y2="-879" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="1661" y2="-641" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="1899" y2="-330" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="2049" y2="32" stroke="rgba(255,255,255,.04)"/></svg>
+<div class="hin"><img class="logo" src="logo.svg" alt="SCS">
+<svg viewBox="0 0 360 360" class="ring" aria-hidden="true">
+<defs><linearGradient id="rg" x1="0" y1="30.0" x2="0" y2="330.0" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#FDBE1B"/><stop offset=".08" stop-color="#F27A3A"/><stop offset=".32" stop-color="#EC5446"/>
+<stop offset=".5" stop-color="#EC5446" stop-opacity="0"/><stop offset=".58" stop-color="#19B0C1" stop-opacity=".15"/><stop offset="1" stop-color="#19B0C1"/></linearGradient></defs>
+<circle cx="180.0" cy="180.0" r="150" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="5"/>
+<path class="arc" d="M180.0 30.0 a150 150 0 1 1 0 300 a150 150 0 1 1 0 -300" fill="none" stroke="url(#rg)" stroke-width="5" stroke-linecap="round"/>
+<image href="mark.svg" x="132.0" y="156.0" width="96" height="48"/></svg>
+<p class="tag c"><b></b>Content week · 13–19 Dec 2026</p>
+<h1>Ten posts, ready to go.</h1>
+<p class="lead">Four reels and six carousels for Instagram, Facebook and LinkedIn, one a day at 17:00.</p>
+<a class="down" href="#week">See the week</a></div></section>
+<main>
+<section id="week" class="wk"><p class="tag"><b></b>The week</p><h2>Posting plan</h2><ol class="sched"><li><div class="d"><b>Sun</b><span>13 Dec</span></div><div class="it"><a href="#post-1"><span class="k">Reel</span>Compass<span class="pl">Instagram · Facebook · LinkedIn</span></a></div></li><li><div class="d"><b>Mon</b><span>14 Dec</span></div><div class="it"><a href="#post-5"><span class="k">Carousel</span>Who gets the briefing<span class="pl">Instagram · Facebook</span></a><a href="#post-6"><span class="k">Carousel</span>Under another firm&#x27;s name<span class="pl">LinkedIn (PDF)</span></a></div></li><li><div class="d"><b>Tue</b><span>15 Dec</span></div><div class="it"><a href="#post-2"><span class="k">Reel</span>One Step Ahead · Episode 1<span class="pl">Instagram · Facebook · LinkedIn</span></a><a href="#post-9"><span class="k">Carousel</span>Two consulting firms had already tried<span class="pl">LinkedIn (PDF) · Instagram story</span></a></div></li><li><div class="d"><b>Wed</b><span>16 Dec</span></div><div class="it"><a href="#post-7"><span class="k">Carousel</span>Field Notes: Tel Aviv<span class="pl">Instagram · Facebook · LinkedIn</span></a></div></li><li><div class="d"><b>Thu</b><span>17 Dec</span></div><div class="it"><a href="#post-3"><span class="k">Reel</span>A hospital in Ibadan<span class="pl">Instagram · Facebook</span></a><a href="#post-8"><span class="k">Carousel</span>Under seven hours<span class="pl">LinkedIn (PDF)</span></a></div></li><li><div class="d"><b>Fri</b><span>18 Dec</span></div><div class="it"><a href="#post-4"><span class="k">Reel</span>Good morning<span class="pl">Instagram · Facebook · LinkedIn</span></a></div></li><li><div class="d"><b>Sat</b><span>19 Dec</span></div><div class="it"><a href="#post-10"><span class="k">Carousel</span>Not a single second<span class="pl">Instagram · Facebook · LinkedIn</span></a></div></li></ol></section>
+<section class="posts"><p class="tag"><b></b>The posts</p><h2>Media and captions</h2>
+<article class="post" id="post-1">
+<header class="ph"><span class="num">01</span><div><p class="tag"><b></b>Reel · Sun 13 Dec · 17:00</p>
+<h3>Compass</h3><p class="plat">Instagram · Facebook · LinkedIn</p></div></header>
+<div class="pb"><div class="media"><div class="phone"><video controls playsinline preload="none" poster="media/r1.jpg" src="media/r1.mp4"></video></div></div><div class="caps"><div class="cap"><div class="caphead"><span class="lbl">Instagram / Facebook</span>
+<button class="copy" data-k="p1ig" type="button">Copy</button></div>
+<pre id="p1ig">Compass: SCS&#x27;s new way to run journey management 🧭
+
+✈️ Every flight tracked live, with alerts before take-off and after landing.
+📰 The news, and what is said online, filtered to where your people are.
+📍 When the route changes, the team on the ground knows first.
+
+For your security team: full transparency.
+For your travellers: first-class service.
+From SCS: total control.
+
+#SCS #QuietlyAhead #JourneyManagement</pre></div><div class="cap"><div class="caphead"><span class="lbl">LinkedIn</span>
+<button class="copy" data-k="p1li" type="button">Copy</button></div>
+<pre id="p1li">Introducing Compass, SCS&#x27;s new way to run journey management.
+
+One system for every trip your people take:
+• Every flight tracked live, with alerts before take-off and after landing
+• The news and what is said online, filtered to where your people are
+• Route changes seen first by the team on the ground
+
+For your security team: full transparency.
+For your travellers: first-class service.
+From SCS: total control.
+
+#SCS #QuietlyAhead #JourneyManagement #TravelRiskManagement</pre></div><div class="cap"><div class="caphead"><span class="lbl">Story line</span>
+<button class="copy" data-k="p1st" type="button">Copy</button></div>
+<pre id="p1st">New from SCS: Compass.</pre></div></div></div></article><article class="post" id="post-5">
+<header class="ph"><span class="num">02</span><div><p class="tag"><b></b>Carousel · Mon 14 Dec · 17:00</p>
+<h3>Who gets the briefing</h3><p class="plat">Instagram · Facebook</p></div></header>
+<div class="pb"><div class="media"><div class="car" data-n="7"><div class="track"><div class="sl"><img src="media/c5_1.jpg" alt="Who gets the briefing, slide 1 of 7" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c5_2.jpg" alt="Who gets the briefing, slide 2 of 7" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c5_3.jpg" alt="Who gets the briefing, slide 3 of 7" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c5_4.jpg" alt="Who gets the briefing, slide 4 of 7" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c5_5.jpg" alt="Who gets the briefing, slide 5 of 7" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c5_6.jpg" alt="Who gets the briefing, slide 6 of 7" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c5_7.jpg" alt="Who gets the briefing, slide 7 of 7" loading="lazy" width="864" height="1080"></div></div>
+<div class="carnav"><button class="prev" type="button" aria-label="Previous slide">&larr;</button><span class="ct lbl">1 / 7</span><button class="next" type="button" aria-label="Next slide">&rarr;</button></div></div><figure class="anim"><video autoplay muted loop playsinline preload="none" src="media/c5_anim.mp4"></video><figcaption class="lbl">Animated cover · video version</figcaption></figure></div><div class="caps"><div class="cap"><div class="caphead"><span class="lbl">Instagram / Facebook</span>
+<button class="copy" data-k="p5ig" type="button">Copy</button></div>
+<pre id="p5ig">The executive got the briefing. Did the people travelling with them? 📋
+
+Who gets the pre-travel briefing:
+• Executives themselves: 82%
+• Their personal assistants: 67%
+• Staff or family travelling with them: 46%
+• The operations center: 36%
+
+Source: ASIS International, 2025 Executive Protection Report, p.14 (&quot;Who gets these briefings?&quot;)
+
+#SCS #QuietlyAhead #ExecutiveProtection #DutyOfCare</pre></div><div class="cap"><div class="caphead"><span class="lbl">LinkedIn</span>
+<button class="copy" data-k="p5li" type="button">Copy</button></div>
+<pre id="p5li">The executive got the briefing. Did the people travelling with them?
+
+In the ASIS 2025 Executive Protection Report, a quarter of organisations rarely or never give pre-travel briefings. Among those that do, the briefing reaches:
+• Executives themselves: 82%
+• Personal assistants to executives: 67%
+• Staff or family travelling with executives: 46%
+• GSOC personnel (or equivalent): 36%
+
+The people around the executive are often the least briefed.
+
+Source: ASIS International, 2025 Executive Protection Report, p.14 (&quot;Who gets these briefings?&quot;)
+
+#SCS #QuietlyAhead #ExecutiveProtection #FamilyOffice #ExecutiveAssistant</pre></div><div class="cap"><div class="caphead"><span class="lbl">Story line</span>
+<button class="copy" data-k="p5st" type="button">Copy</button></div>
+<pre id="p5st">Who else got the brief? 82% · 67% · 46% · 36%</pre></div></div></div></article><article class="post" id="post-6">
+<header class="ph"><span class="num">03</span><div><p class="tag"><b></b>Carousel · Mon 14 Dec · 17:00</p>
+<h3>Under another firm&#x27;s name</h3><p class="plat">LinkedIn (PDF)</p></div></header>
+<div class="pb"><div class="media"><div class="car" data-n="7"><div class="track"><div class="sl"><img src="media/c6_1.jpg" alt="Under another firm&#x27;s name, slide 1 of 7" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c6_2.jpg" alt="Under another firm&#x27;s name, slide 2 of 7" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c6_3.jpg" alt="Under another firm&#x27;s name, slide 3 of 7" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c6_4.jpg" alt="Under another firm&#x27;s name, slide 4 of 7" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c6_5.jpg" alt="Under another firm&#x27;s name, slide 5 of 7" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c6_6.jpg" alt="Under another firm&#x27;s name, slide 6 of 7" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c6_7.jpg" alt="Under another firm&#x27;s name, slide 7 of 7" loading="lazy" width="864" height="1080"></div></div>
+<div class="carnav"><button class="prev" type="button" aria-label="Previous slide">&larr;</button><span class="ct lbl">1 / 7</span><button class="next" type="button" aria-label="Next slide">&rarr;</button></div></div><figure class="anim"><video autoplay muted loop playsinline preload="none" src="media/c6_anim.mp4"></video><figcaption class="lbl">Animated cover · video version</figcaption></figure></div><div class="caps"><div class="cap"><div class="caphead"><span class="lbl">Instagram / Facebook</span>
+<button class="copy" data-k="p6ig" type="button">Copy</button></div>
+<pre id="p6ig">Some days we work under another firm&#x27;s name. Five rules we keep 🤝
+
+1 Remember who hired you
+2 Report first, so nobody has to chase you
+3 Bring a solution, not the problem
+4 Report every mistake, even the small ones
+5 No business cards, no personal socials
+
+From our article: https://o-scs.com/case-studies/5-tips-for-excelling-as-an-executive-protection-subcontractor
+
+#SCS #QuietlyAhead #ExecutiveProtection #Subcontracting</pre></div><div class="cap"><div class="caphead"><span class="lbl">LinkedIn</span>
+<button class="copy" data-k="p6li" type="button">Copy</button></div>
+<pre id="p6li">Some days we work under another firm&#x27;s name.
+
+Subcontracting is routine in executive protection. The principal is the person you protect, but the CSO, the GSOC or the contracting firm decides whether you work with them again. Five rules we keep:
+
+1. Remember who hired you. The firm that contracted you is your client too.
+2. Report first. Be their eyes and ears on the ground, and don&#x27;t make them chase information.
+3. Bring a solution, not the problem.
+4. Report every mistake, even the small ones. Concealing facts is a reliability problem.
+5. Represent them, not yourself: no business cards, no personal social media.
+
+Full article: https://o-scs.com/case-studies/5-tips-for-excelling-as-an-executive-protection-subcontractor
+
+#SCS #QuietlyAhead #ExecutiveProtection #SecurityIndustry</pre></div><div class="cap"><div class="caphead"><span class="lbl">Story line</span>
+<button class="copy" data-k="p6st" type="button">Copy</button></div>
+<pre id="p6st">Working under someone else&#x27;s name: five rules.</pre></div></div></div></article><article class="post" id="post-2">
+<header class="ph"><span class="num">04</span><div><p class="tag"><b></b>Reel · Tue 15 Dec · 17:00</p>
+<h3>One Step Ahead · Episode 1</h3><p class="plat">Instagram · Facebook · LinkedIn</p></div></header>
+<div class="pb"><div class="media"><div class="phone"><video controls playsinline preload="none" poster="media/r2.jpg" src="media/r2.mp4"></video></div></div><div class="caps"><div class="cap"><div class="caphead"><span class="lbl">Instagram / Facebook</span>
+<button class="copy" data-k="p2ig" type="button">Copy</button></div>
+<pre id="p2ig">Four people. One route. One risk nobody else saw.
+
+One Step Ahead, episode 1 🎬
+
+#SCS #QuietlyAhead #ExecutiveProtection #Animation</pre></div><div class="cap"><div class="caphead"><span class="lbl">LinkedIn</span>
+<button class="copy" data-k="p2li" type="button">Copy</button></div>
+<pre id="p2li">One Step Ahead, episode 1.
+
+On the way to an event, the team reads a risk at the main entrance and moves the client to the east entrance before anyone notices. That is most of the job: decisions made early, so the day stays ordinary.
+
+#SCS #QuietlyAhead #ExecutiveProtection</pre></div><div class="cap"><div class="caphead"><span class="lbl">Story line</span>
+<button class="copy" data-k="p2st" type="button">Copy</button></div>
+<pre id="p2st">One step ahead. Episode 1 is up.</pre></div></div></div></article><article class="post" id="post-9">
+<header class="ph"><span class="num">05</span><div><p class="tag"><b></b>Carousel · Tue 15 Dec · 17:00</p>
+<h3>Two consulting firms had already tried</h3><p class="plat">LinkedIn (PDF) · Instagram story</p></div></header>
+<div class="pb"><div class="media"><div class="car" data-n="8"><div class="track"><div class="sl"><img src="media/c9_1.jpg" alt="Two consulting firms had already tried, slide 1 of 8" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c9_2.jpg" alt="Two consulting firms had already tried, slide 2 of 8" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c9_3.jpg" alt="Two consulting firms had already tried, slide 3 of 8" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c9_4.jpg" alt="Two consulting firms had already tried, slide 4 of 8" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c9_5.jpg" alt="Two consulting firms had already tried, slide 5 of 8" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c9_6.jpg" alt="Two consulting firms had already tried, slide 6 of 8" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c9_7.jpg" alt="Two consulting firms had already tried, slide 7 of 8" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c9_8.jpg" alt="Two consulting firms had already tried, slide 8 of 8" loading="lazy" width="864" height="1080"></div></div>
+<div class="carnav"><button class="prev" type="button" aria-label="Previous slide">&larr;</button><span class="ct lbl">1 / 8</span><button class="next" type="button" aria-label="Next slide">&rarr;</button></div></div></div><div class="caps"><div class="cap"><div class="caphead"><span class="lbl">Instagram / Facebook</span>
+<button class="copy" data-k="p9ig" type="button">Copy</button></div>
+<pre id="p9ig">(Instagram story only) one frame: &quot;7.1% → 1.8%. Same road.&quot; with the link sticker to the full case.</pre></div><div class="cap"><div class="caphead"><span class="lbl">LinkedIn</span>
+<button class="copy" data-k="p9li" type="button">Copy</button></div>
+<pre id="p9li">Two consulting firms had already tried.
+
+In 2015, the ministry of energy of an African country asked SCS for help with theft on a national scale. Criminals were targeting oil and gas deliveries on a 450 km road journey. The theft rate stood at 7.1%.
+
+• Six weeks to map the problem: the case, the numbers and how the deliveries were run. We also started working with the police.
+• Four weeks to build and implement the solution.
+• 12 months from the start of the programme, theft was down to 1.8%.
+
+The client became more profitable and more competitive, on a problem two other consulting firms had not solved.
+
+Full case study: https://o-scs.com/case-studies/crisis-management-case-study-west-africa
+
+#SCS #QuietlyAhead #CrisisManagement #SecurityConsulting</pre></div><div class="cap"><div class="caphead"><span class="lbl">Story line</span>
+<button class="copy" data-k="p9st" type="button">Copy</button></div>
+<pre id="p9st">7.1% → 1.8%. Same road.</pre></div></div></div></article><article class="post" id="post-7">
+<header class="ph"><span class="num">06</span><div><p class="tag"><b></b>Carousel · Wed 16 Dec · 17:00</p>
+<h3>Field Notes: Tel Aviv</h3><p class="plat">Instagram · Facebook · LinkedIn</p></div></header>
+<div class="pb"><div class="media"><div class="car" data-n="5"><div class="track"><div class="sl"><img src="media/c7_1.jpg" alt="Field Notes: Tel Aviv, slide 1 of 5" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c7_2.jpg" alt="Field Notes: Tel Aviv, slide 2 of 5" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c7_3.jpg" alt="Field Notes: Tel Aviv, slide 3 of 5" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c7_4.jpg" alt="Field Notes: Tel Aviv, slide 4 of 5" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c7_5.jpg" alt="Field Notes: Tel Aviv, slide 5 of 5" loading="lazy" width="864" height="1080"></div></div>
+<div class="carnav"><button class="prev" type="button" aria-label="Previous slide">&larr;</button><span class="ct lbl">1 / 5</span><button class="next" type="button" aria-label="Next slide">&rarr;</button></div></div><figure class="anim"><video autoplay muted loop playsinline preload="none" src="media/c7_anim.mp4"></video><figcaption class="lbl">Animated cover · video version</figcaption></figure></div><div class="caps"><div class="cap"><div class="caphead"><span class="lbl">Instagram / Facebook</span>
+<button class="copy" data-k="p7ig" type="button">Copy</button></div>
+<pre id="p7ig">Field Notes: Tel Aviv 📍 three things our local team knows
+
+1 Picking someone up at Ben Gurion? Don&#x27;t wait at arrivals. Airport police move cars that wait there. Wait upstairs, at departures.
+2 Light-rail works have narrowed main roads, and Waze sends wide cars into narrow streets. Leave extra time.
+3 Plan advances Sunday to Thursday. On Fridays many offices are closed.
+
+More in our article: https://o-scs.com/case-studies/5-insider-tips-for-ep-agents-operating-in-tel-aviv
+
+#SCS #QuietlyAhead #ExecutiveProtection #TelAviv</pre></div><div class="cap"><div class="caphead"><span class="lbl">LinkedIn</span>
+<button class="copy" data-k="p7li" type="button">Copy</button></div>
+<pre id="p7li">Field Notes: Tel Aviv. What a local team knows that a team flying in doesn&#x27;t.
+
+1. Ben Gurion: airport police monitor and move vehicles waiting at arrivals. Keep the car upstairs at departures and bring the principal up.
+2. Traffic: the light-rail works have closed or narrowed main roads. Waze helps, but it sends wide vehicles like SUVs and minivans into narrow streets. Plan extra time.
+3. Advances: Israel&#x27;s work week runs Sunday to Thursday. Many government buildings and companies aren&#x27;t open on Friday, so plan advances for Sunday to Thursday.
+
+First in a series from our local teams. Full article: https://o-scs.com/case-studies/5-insider-tips-for-ep-agents-operating-in-tel-aviv
+
+#SCS #QuietlyAhead #ExecutiveProtection #TelAviv</pre></div><div class="cap"><div class="caphead"><span class="lbl">Story line</span>
+<button class="copy" data-k="p7st" type="button">Copy</button></div>
+<pre id="p7st">Field Notes: Tel Aviv. Three tips from our local team.</pre></div></div></div></article><article class="post" id="post-3">
+<header class="ph"><span class="num">07</span><div><p class="tag"><b></b>Reel · Thu 17 Dec · 17:00</p>
+<h3>A hospital in Ibadan</h3><p class="plat">Instagram · Facebook</p></div></header>
+<div class="pb"><div class="media"><div class="phone"><video controls playsinline preload="none" poster="media/r3.jpg" src="media/r3.mp4"></video></div></div><div class="caps"><div class="cap"><div class="caphead"><span class="lbl">Instagram / Facebook</span>
+<button class="copy" data-k="p3ig" type="button">Copy</button></div>
+<pre id="p3ig">Nigeria, November 2019. A client&#x27;s executive was held at a hospital in Ibadan after treatment, with no cash, no documents and soon no phone.
+
+⏱ Under 4 hours: our Lagos team, travelling by motorcycle instead of SUVs, met the team in Ibadan.
+🏥 Our Tel Aviv desk narrowed the search to three hospitals. At the second, a copy of his passport identified him.
+✈️ Under 7 hours after the first call, he was out. He rested in Lagos and flew out the next day.
+
+Full case: https://o-scs.com/case-studies/health-scare-escalating-into-a-security-emergency
+
+#SCS #QuietlyAhead #ExecutiveProtection #CrisisManagement #Nigeria</pre></div><div class="cap"><div class="caphead"><span class="lbl">LinkedIn</span>
+<button class="copy" data-k="p3li" type="button">Copy</button></div>
+<pre id="p3li">A hospital in Ibadan wouldn&#x27;t let him leave.
+
+In late November 2019 a longstanding client called our operations desk in Tel Aviv. Their executive had been treated at a hospital in Ibadan, Nigeria, and the hospital was holding him until a large cash bill was paid. He had no documents, and then his phone was out of reach. Nobody knew which hospital.
+
+What happened next:
+• A team that had just finished a job in Lagos left straight away, on motorcycles rather than SUVs to cut the journey time.
+• Our Tel Aviv back office narrowed the search to three hospitals.
+• Less than four hours after the call, the Lagos team and the Ibadan team met and split up.
+• At the second hospital, a copy of his passport identified him to the staff.
+• A little under seven hours after the first alert, he was out, with his belongings and the bill settled.
+
+Full case study: https://o-scs.com/case-studies/health-scare-escalating-into-a-security-emergency
+
+#SCS #QuietlyAhead #ExecutiveProtection #CrisisManagement</pre></div><div class="cap"><div class="caphead"><span class="lbl">Story line</span>
+<button class="copy" data-k="p3st" type="button">Copy</button></div>
+<pre id="p3st">Under seven hours. A true SCS case from Nigeria.</pre></div></div></div></article><article class="post" id="post-8">
+<header class="ph"><span class="num">08</span><div><p class="tag"><b></b>Carousel · Thu 17 Dec · 17:00</p>
+<h3>Under seven hours</h3><p class="plat">LinkedIn (PDF)</p></div></header>
+<div class="pb"><div class="media"><div class="car" data-n="7"><div class="track"><div class="sl"><img src="media/c8_1.jpg" alt="Under seven hours, slide 1 of 7" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c8_2.jpg" alt="Under seven hours, slide 2 of 7" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c8_3.jpg" alt="Under seven hours, slide 3 of 7" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c8_4.jpg" alt="Under seven hours, slide 4 of 7" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c8_5.jpg" alt="Under seven hours, slide 5 of 7" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c8_6.jpg" alt="Under seven hours, slide 6 of 7" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c8_7.jpg" alt="Under seven hours, slide 7 of 7" loading="lazy" width="864" height="1080"></div></div>
+<div class="carnav"><button class="prev" type="button" aria-label="Previous slide">&larr;</button><span class="ct lbl">1 / 7</span><button class="next" type="button" aria-label="Next slide">&rarr;</button></div></div><figure class="anim"><video autoplay muted loop playsinline preload="none" src="media/c8_anim.mp4"></video><figcaption class="lbl">Animated cover · video version</figcaption></figure></div><div class="caps"><div class="cap"><div class="caphead"><span class="lbl">Instagram / Facebook</span>
+<button class="copy" data-k="p8ig" type="button">Copy</button></div>
+<pre id="p8ig">Nigeria, November 2019. A client&#x27;s executive was held at a hospital in Ibadan after treatment, with no cash, no documents and soon no phone.
+
+⏱ Under 4 hours: our Lagos team, travelling by motorcycle instead of SUVs, met the team in Ibadan.
+🏥 Our Tel Aviv desk narrowed the search to three hospitals. At the second, a copy of his passport identified him.
+✈️ Under 7 hours after the first call, he was out. He rested in Lagos and flew out the next day.
+
+Full case: https://o-scs.com/case-studies/health-scare-escalating-into-a-security-emergency
+
+#SCS #QuietlyAhead #ExecutiveProtection #CrisisManagement #Nigeria</pre></div><div class="cap"><div class="caphead"><span class="lbl">LinkedIn</span>
+<button class="copy" data-k="p8li" type="button">Copy</button></div>
+<pre id="p8li">A hospital in Ibadan wouldn&#x27;t let him leave.
+
+In late November 2019 a longstanding client called our operations desk in Tel Aviv. Their executive had been treated at a hospital in Ibadan, Nigeria, and the hospital was holding him until a large cash bill was paid. He had no documents, and then his phone was out of reach. Nobody knew which hospital.
+
+What happened next:
+• A team that had just finished a job in Lagos left straight away, on motorcycles rather than SUVs to cut the journey time.
+• Our Tel Aviv back office narrowed the search to three hospitals.
+• Less than four hours after the call, the Lagos team and the Ibadan team met and split up.
+• At the second hospital, a copy of his passport identified him to the staff.
+• A little under seven hours after the first alert, he was out, with his belongings and the bill settled.
+
+Full case study: https://o-scs.com/case-studies/health-scare-escalating-into-a-security-emergency
+
+#SCS #QuietlyAhead #ExecutiveProtection #CrisisManagement</pre></div><div class="cap"><div class="caphead"><span class="lbl">Story line</span>
+<button class="copy" data-k="p8st" type="button">Copy</button></div>
+<pre id="p8st">Under seven hours. A true SCS case from Nigeria.</pre></div></div></div></article><article class="post" id="post-4">
+<header class="ph"><span class="num">09</span><div><p class="tag"><b></b>Reel · Fri 18 Dec · 17:00</p>
+<h3>Good morning</h3><p class="plat">Instagram · Facebook · LinkedIn</p></div></header>
+<div class="pb"><div class="media"><div class="phone"><video controls playsinline preload="none" poster="media/r4.jpg" src="media/r4.mp4"></video></div></div><div class="caps"><div class="cap"><div class="caphead"><span class="lbl">Instagram / Facebook</span>
+<button class="copy" data-k="p4ig" type="button">Copy</button></div>
+<pre id="p4ig">Pickup at 07:00. The team checks in at 05:15 ☀️
+
+📱 An hour before the team meets, everyone sends &quot;Good morning&quot; to the team group. If someone is quiet, there&#x27;s time to fix it.
+🚗 The team arrives 30 to 45 minutes before pickup, for a flat tyre, a late teammate, anything.
+
+Many chances to succeed. Only one to fail.
+
+#SCS #QuietlyAhead #ExecutiveProtection</pre></div><div class="cap"><div class="caphead"><span class="lbl">LinkedIn</span>
+<button class="copy" data-k="p4li" type="button">Copy</button></div>
+<pre id="p4li">Many chances to succeed. Only one to fail.
+
+In executive protection you can run dozens of operations well and still be remembered for the one time the principal missed a flight because the driver was late. So the morning runs on routine, not luck:
+
+1. The team is scheduled to arrive 30 to 45 minutes before pickup.
+2. An hour before the team meets, every team member sends &quot;Good morning&quot; to the team&#x27;s group. If someone doesn&#x27;t, there is still time to find a solution.
+
+It&#x27;s a small habit, and it has saved more than one morning.
+
+From our article on logistics in executive protection: https://o-scs.com/case-studies/5-useful-logistic-tips-for-executive-protection-operations
+
+#SCS #QuietlyAhead #ExecutiveAssistant</pre></div><div class="cap"><div class="caphead"><span class="lbl">Story line</span>
+<button class="copy" data-k="p4st" type="button">Copy</button></div>
+<pre id="p4st">05:15. Good morning, team.</pre></div></div></div></article><article class="post" id="post-10">
+<header class="ph"><span class="num">10</span><div><p class="tag"><b></b>Carousel · Sat 19 Dec · 17:00</p>
+<h3>Not a single second</h3><p class="plat">Instagram · Facebook · LinkedIn</p></div></header>
+<div class="pb"><div class="media"><div class="car" data-n="5"><div class="track"><div class="sl"><img src="media/c10_1.jpg" alt="Not a single second, slide 1 of 5" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c10_2.jpg" alt="Not a single second, slide 2 of 5" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c10_3.jpg" alt="Not a single second, slide 3 of 5" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c10_4.jpg" alt="Not a single second, slide 4 of 5" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c10_5.jpg" alt="Not a single second, slide 5 of 5" loading="lazy" width="864" height="1080"></div></div>
+<div class="carnav"><button class="prev" type="button" aria-label="Previous slide">&larr;</button><span class="ct lbl">1 / 5</span><button class="next" type="button" aria-label="Next slide">&rarr;</button></div></div></div><div class="caps"><div class="cap"><div class="caphead"><span class="lbl">Instagram / Facebook</span>
+<button class="copy" data-k="p10ig" type="button">Copy</button></div>
+<pre id="p10ig">How long can the car be left alone before it needs checking? 🤔
+
+Our answer: not a single second. If a security driver ever leaves the vehicle unattended, it gets a full search before anyone uses it again 🔦
+
+One of the questions we suggest asking any security driver before you hire.
+
+#SCS #QuietlyAhead #SecureTransportation</pre></div><div class="cap"><div class="caphead"><span class="lbl">LinkedIn</span>
+<button class="copy" data-k="p10li" type="button">Copy</button></div>
+<pre id="p10li">A question we suggest asking any security driver before you hire them:
+
+&quot;How long can a vehicle be left unattended and not need to be inspected afterwards?&quot;
+
+The answer is not a single second. If the driver ever has to leave the vehicle, they search it fully before it&#x27;s used again: torch, mirror, under the bonnet.
+
+It&#x27;s a small question that shows the difference between a chauffeur and a security driver.
+
+More questions from our article on choosing a security driver: https://o-scs.com/case-studies/security-driving-the-process-behind-choosing-a-driver
+
+#SCS #QuietlyAhead #SecureTransportation</pre></div><div class="cap"><div class="caphead"><span class="lbl">Story line</span>
+<button class="copy" data-k="p10st" type="button">Copy</button></div>
+<pre id="p10st">How long can the car be left alone? Guess first.</pre></div></div></div></article></section>
+</main>
+<footer><img src="mark.svg" alt="" width="64"><p class="lbl">SCS · Quietly ahead</p></footer>
+<script>document.querySelectorAll('.car').forEach(c=>{
+  const t=c.querySelector('.track'),n=+c.dataset.n,ct=c.querySelector('.ct'),p=c.querySelector('.prev'),x=c.querySelector('.next');
+  const cur=()=>Math.round(t.scrollLeft/t.clientWidth);
+  const upd=()=>{const i=cur();ct.textContent=(i+1)+' / '+n;p.disabled=i===0;x.disabled=i===n-1};
+  t.addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});
+  p.onclick=()=>t.scrollTo({left:(cur()-1)*t.clientWidth,behavior:'smooth'});
+  x.onclick=()=>t.scrollTo({left:(cur()+1)*t.clientWidth,behavior:'smooth'});
+  upd();
+});
+document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{
+  const txt=document.getElementById(b.dataset.k).textContent;
+  try{await navigator.clipboard.writeText(txt)}catch(e){const a=document.createElement('textarea');a.value=txt;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}
+  b.textContent='Copied';b.classList.add('ok');setTimeout(()=>{b.textContent='Copy';b.classList.remove('ok')},1600);
+});
+const vids=document.querySelectorAll('.anim video');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.preload='auto';e.target.play().catch(()=>{})}else e.target.pause()}),{rootMargin:'200px'});
+vids.forEach(v=>io.observe(v));
+</script></body></html>
