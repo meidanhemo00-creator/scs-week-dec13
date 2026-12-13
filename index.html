@@ -85,6 +85,20 @@ footer img{display:block;margin:0 auto 18px;opacity:.9}
 @media (prefers-reduced-motion:reduce){.arc{animation:none}html{scroll-behavior:auto}}
 
 .sched.list li{display:block;padding:18px 0}
+
+section.meta{padding:110px 0 40px;border-top:1px solid var(--line)}
+.mlead{font:400 19px/1.5 Figtree;color:var(--mut);max-width:640px;margin:-16px 0 40px}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:48px}
+.nums div{padding:26px 0;border-right:1px solid var(--line);padding-left:22px}
+.nums div:first-child{padding-left:0}.nums div:last-child{border-right:0}
+.nums b{display:block;font:500 clamp(30px,4vw,48px)/1 Figtree;letter-spacing:-.03em;margin-bottom:12px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-bottom:48px}
+.cols .lbl{color:var(--teal);margin-bottom:16px}
+.cols ul{list-style:none;display:grid;gap:12px}
+.cols li{font:400 16px/1.5 Figtree;color:#D5DDE2;padding-left:16px;position:relative}
+.cols li:before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--o1)}
+.meta .cap{max-width:760px}
+@media (max-width:860px){.nums{grid-template-columns:repeat(2,1fr)}.nums div:nth-child(2){border-right:0}.nums div:nth-child(3){padding-left:0;border-top:1px solid var(--line)}.nums div:nth-child(4){border-top:1px solid var(--line)}.cols{grid-template-columns:1fr;gap:30px}}
 </style></head><body>
 <div id="grain"></div>
 <section class="hero"><svg class="grid" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="600" cy="420" r="110" fill="none" stroke="rgba(255,255,255,.07)"/><circle cx="600" cy="420" r="220" fill="none" stroke="rgba(255,255,255,.07)"/><circle cx="600" cy="420" r="330" fill="none" stroke="rgba(255,255,255,.07)"/><circle cx="600" cy="420" r="440" fill="none" stroke="rgba(255,255,255,.07)"/><circle cx="600" cy="420" r="550" fill="none" stroke="rgba(255,255,255,.07)"/><circle cx="600" cy="420" r="660" fill="none" stroke="rgba(255,255,255,.07)"/><circle cx="600" cy="420" r="770" fill="none" stroke="rgba(255,255,255,.07)"/><circle cx="600" cy="420" r="880" fill="none" stroke="rgba(255,255,255,.07)"/><circle cx="600" cy="420" r="990" fill="none" stroke="rgba(255,255,255,.07)"/><circle cx="600" cy="420" r="1100" fill="none" stroke="rgba(255,255,255,.07)"/><circle cx="600" cy="420" r="1210" fill="none" stroke="rgba(255,255,255,.07)"/><line x1="600" y1="420" x2="2100" y2="420" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="2049" y2="808" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="1899" y2="1170" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="1661" y2="1481" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="1350" y2="1719" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="988" y2="1869" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="600" y2="1920" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="212" y2="1869" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="-150" y2="1719" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="-461" y2="1481" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="-699" y2="1170" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="-849" y2="808" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="-900" y2="420" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="-849" y2="32" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="-699" y2="-330" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="-461" y2="-641" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="-150" y2="-879" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="212" y2="-1029" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="600" y2="-1080" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="988" y2="-1029" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="1350" y2="-879" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="1661" y2="-641" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="1899" y2="-330" stroke="rgba(255,255,255,.04)"/><line x1="600" y1="420" x2="2049" y2="32" stroke="rgba(255,255,255,.04)"/></svg>
@@ -293,7 +307,7 @@ Full case study: https://o-scs.com/case-studies/health-scare-escalating-into-a-s
 <header class="ph"><span class="num">08</span><div><p class="tag"><b></b>Carousel</p>
 <h3>Not a single second</h3><p class="plat">Instagram · Facebook · LinkedIn</p></div></header>
 <div class="pb"><div class="media"><div class="car" data-n="5"><div class="track"><div class="sl"><img src="media/c10_1.jpg" alt="Not a single second, slide 1 of 5" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c10_2.jpg" alt="Not a single second, slide 2 of 5" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c10_3.jpg" alt="Not a single second, slide 3 of 5" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c10_4.jpg" alt="Not a single second, slide 4 of 5" loading="lazy" width="864" height="1080"></div><div class="sl"><img src="media/c10_5.jpg" alt="Not a single second, slide 5 of 5" loading="lazy" width="864" height="1080"></div></div>
-<div class="carnav"><button class="prev" type="button" aria-label="Previous slide">&larr;</button><span class="ct lbl">1 / 5</span><button class="next" type="button" aria-label="Next slide">&rarr;</button></div></div></div><div class="caps"><div class="cap"><div class="caphead"><span class="lbl">Instagram / Facebook</span>
+<div class="carnav"><button class="prev" type="button" aria-label="Previous slide">&larr;</button><span class="ct lbl">1 / 5</span><button class="next" type="button" aria-label="Next slide">&rarr;</button></div></div><figure class="anim"><video autoplay muted loop playsinline preload="none" src="media/c10_anim.mp4"></video><figcaption class="lbl">Animated cover · video version</figcaption></figure></div><div class="caps"><div class="cap"><div class="caphead"><span class="lbl">Instagram / Facebook</span>
 <button class="copy" data-k="p10ig" type="button">Copy</button></div>
 <pre id="p10ig">How long can the car be left alone before it needs checking? 🤔
 
@@ -316,6 +330,32 @@ More questions from our article on choosing a security driver: https://o-scs.com
 #SCS #QuietlyAhead #SecureTransportation</pre></div><div class="cap"><div class="caphead"><span class="lbl">Story line</span>
 <button class="copy" data-k="p10st" type="button">Copy</button></div>
 <pre id="p10st">How long can the car be left alone? Guess first.</pre></div></div></div></article></section>
+<section id="meta" class="meta"><p class="tag"><b></b>Meta ads recap</p><h2>What we ran in December</h2>
+<p class="mlead">Two Instagram reels (AWS Summit Tel Aviv and Five Lines) sending people to the @scs.ops profile. ₪30 a day from 1 Dec, paused on 12 Dec.</p>
+<div class="nums"><div><b>₪214</b><span class="lbl">Spent</span></div><div><b>9,103</b><span class="lbl">Impressions</span></div><div><b>1,035</b><span class="lbl">Profile visits</span></div><div><b>₪0.21</b><span class="lbl">Per visit</span></div></div>
+<div class="cols"><div><p class="lbl">What worked</p><ul><li>Cheap reach: over 1,000 people opened our profile.</li><li>Real event footage (AWS Summit) made an ad that clearly looks like SCS.</li></ul></div>
+<div><p class="lbl">What didn’t</p><ul><li>The visits didn’t turn into enough new followers, so we stopped it.</li><li>A wide country list sent the budget to cheap, low-quality markets. A very narrow list almost stopped delivery.</li></ul></div>
+<div><p class="lbl">Next time</p><ul><li>Promote only posts that already performed organically.</li><li>Lead with real people from the field. We have all the footage from the photographer, and the photos and videos are being edited.</li><li>Target the markets where SCS actually works, and set up advertiser verification first (Meta requires it from 19 Dec).</li></ul></div></div>
+<div class="cap"><div class="caphead"><span class="lbl">Full message</span>
+<button class="copy" data-k="metamsg" type="button">Copy</button></div>
+<pre id="metamsg">Hey team, here&#x27;s a short wrap-up of the Meta campaign.
+
+What we ran: two reels on Instagram (AWS Summit Tel Aviv and the Five Lines reel), sending people to the @scs.ops profile. ₪30 a day from 1 Dec, paused on 12 Dec.
+
+Results: ₪214 spent, 9,103 impressions, 1,035 profile visits (about ₪0.21 a visit).
+
+What worked
+• Cheap reach: over 1,000 people opened our profile.
+• Real event footage (AWS Summit) made an ad that clearly looks like SCS.
+
+What didn&#x27;t
+• The visits didn&#x27;t turn into enough new followers, so we stopped it.
+• A wide country list sent the budget to cheap, low-quality markets. A very narrow list almost stopped delivery.
+
+Next time
+• Promote only posts that already performed organically.
+• Lead with real people from the field. We got all the footage from the photographer. Downloading everything will take me a while, and I&#x27;m already editing the photos and videos.
+• Target the markets where SCS actually works, and set up advertiser verification first (Meta requires it from 19 Dec).</pre></div></section>
 </main>
 <footer><img src="mark.svg" alt="" width="64"><p class="lbl">SCS · Quietly ahead</p></footer>
 <script>document.querySelectorAll('.car').forEach(c=>{
